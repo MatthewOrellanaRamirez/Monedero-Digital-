@@ -1,0 +1,8 @@
+package com.monedero.digital.service.isp;
+
+import com.monedero.digital.model.User;
+
+public interface WritableUser {
+    User saveUser(User user);
+    void deleteUser(Long id);
+}
